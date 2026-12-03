@@ -1,6 +1,6 @@
 # Credit Card Fraud Analysis
 
-**An end-to-end fraud analytics project — 283,726 transactions, 473 frauds, two dashboards, and the decisions they support.**
+**An end-to-end fraud analytics project:  283,726 transactions, 473 frauds, two dashboards, and the decisions they support.**
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-2.x-150458?logo=pandas&logoColor=white)
