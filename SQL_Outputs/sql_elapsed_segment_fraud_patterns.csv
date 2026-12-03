@@ -1,0 +1,9 @@
+Elapsed_Time_Segment,Total_Transactions,Fraud_Transactions,Fraud_Rate_Pct
+Elapsed Segment 0-5 hours,12296,55,0.4473
+Elapsed Segment 6-11 hours,34897,91,0.2608
+Elapsed Segment 12-17 hours,46731,71,0.1519
+Elapsed Segment 18-23 hours,50312,55,0.1093
+Elapsed Segment 24-29 hours,11546,60,0.5197
+Elapsed Segment 30-35 hours,35746,27,0.0755
+Elapsed Segment 36-41 hours,49390,62,0.1255
+Elapsed Segment 42-47 hours,42808,52,0.1215

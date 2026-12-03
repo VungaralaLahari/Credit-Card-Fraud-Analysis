@@ -1,0 +1,4 @@
+Amount_Segment,Total_Transactions,Fraud_Transactions,Fraud_Rate_Pct
+Low Amount,188810,292,0.1547
+Medium Amount,85457,147,0.172
+High Amount,9459,34,0.3594
