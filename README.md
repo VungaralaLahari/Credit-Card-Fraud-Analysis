@@ -50,13 +50,13 @@ This project answers five questions:
 
 ### Page 1 - Fraud Overview
 
-![Fraud Overview](./Output_Power_bi/Credit_Card_Fraud_Overview.png)
+![Fraud Overview](Credit_Card_Fraud_Overview.png)
 
 Five KPI cards, average amount by class, volume and rate by amount band, class share, fraud counts by elapsed segment and observed fraud rate by amount band.
 
 ### Page 2 - Fraud Pattern Analysis
 
-![Fraud Pattern Analysis](./Output_Power_bi/Fraud_Pattern_Analyis.png)
+![Fraud Pattern Analysis](Fraud_Pattern_Analyis.png)
 
 Ranked elapsed hours with volume context, the observed fraud-rate curve across 48 hours, transaction volume by segment, and a fraud-rate matrix crossing amount band with elapsed segment.
 
@@ -88,7 +88,7 @@ Ranked elapsed hours with volume context, the observed fraud-rate curve across 4
 | 4 | Set the model threshold to review capacity (~150 alerts/day), not to 0.5 | Data Science | FP per TP, recall |
 | 5 | Request timestamps, merchant, device and customer ID in the next extract | Data Engineering | Fields delivered |
 
-Full reasoning, trade-offs and a KPI watch-list are in [`insights.md`](insights.md). The complete teaching guide (Python, statistics, SQL, Power BI, 75 interview questions) is in `learn_project.docx`.
+Full reasoning, trade-offs and a KPI watch-list are in [`insights.md`](insights.md). 
 
 ---
 
@@ -264,17 +264,13 @@ jupyter notebook Notebook.ipynb
 
 ```
 .
-├── Notebook.ipynb         # cleaning, EDA, statistics, SQL, baseline model
-├── Notebook_Change_Log.docx    # every change vs the original notebook
+├── Credit_Card_Fraud_Notebook.ipynb         # cleaning, EDA, statistics, SQL, baseline model
 ├── SQL_outputs/          # 9 verified result sets (CSV)
-├── Output_Power_bi/
-│  ├── Credit_Card_Fraud_Overview.png
-│  └── Fraud_Pattern_Analyis.png
-├── learn_project.docx       # full teaching guide + 75 interview Q&As
-├── learn_project.pdf        # rendered preview of the guide
+├── Credit_Card_Fraud_Overview.png
+├── Fraud_Pattern_Analyis.png
 ├── insights.md           # findings → recommendations → decisions
-├── README.md
-└── .gitignore
+└── README.md
+
 ```
 
 Not committed (size): `creditcard.csv` (144 MB), `cleaned_data.csv` (144 MB), `fraud.db` (76 MB), `Credit_Card_Fraud.pbix` (125 MB).
@@ -305,6 +301,4 @@ Not committed (size): `creditcard.csv` (144 MB), `cleaned_data.csv` (144 MB), `f
 
 ## Author
 
-**Lahari** - data analytics portfolio project.
-
-If you found this useful, a star is appreciated. Feedback and corrections are welcome via issues.
+**Lahari** 
