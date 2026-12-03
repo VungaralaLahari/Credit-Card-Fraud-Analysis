@@ -10,7 +10,6 @@ Across 283,726 card transactions spanning 48 hours, 473 were fraudulent - **0.17
 
 That single finding changes the control strategy. A high-value rule catches the cash-out but misses half the events; a low-value rule catches the probes but floods the review queue. The recommendation is therefore **two rules with two different responses**: a velocity rule with step-up authentication for micro-transactions, and step-up authentication in the 500–1,000 band, which runs at **2.35× the base fraud rate**. Timing adds a second lever: the lowest-volume elapsed segments (0–5 and 24–29 hours) carry the highest rates - roughly 3× the quietest segment - and the pattern repeats 24 hours later (correlation 0.623), so thresholds should be *lower*, and coverage *higher*, in those windows.
 
-> **Units:** the dataset does not document a currency, so amounts below are shown in the dataset's native units with no currency symbol.
 
 ---
 
@@ -18,13 +17,13 @@ That single finding changes the control strategy. A high-value rule catches the 
 
 ### Page 1 - Fraud Overview
 
-![Fraud Overview](./Output_Power_bi/Credit_Card_Fraud_Overview.png)
+![Fraud Overview](Credit_Card_Fraud_Overview.png)
 
 *Scale, share and shape: five KPI cards, average amount by class, volume and rate by amount band, class share, and fraud counts by elapsed segment.*
 
 ### Page 2 - Fraud Pattern Analysis
 
-![Fraud Pattern Analysis](./Output_Power_bi/Fraud_Pattern_Analyis.png)
+![Fraud Pattern Analysis](Fraud_Pattern_Analyis.png)
 
 *Where and when: ranked elapsed hours with volume context, the 48-hour fraud-rate curve, segment volume, and the amount x segment matrix.*
 
